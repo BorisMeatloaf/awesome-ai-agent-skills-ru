@@ -1254,6 +1254,181 @@
       "updatedAt": "2026-12-07T11:37:32.955Z"
     },
     {
+      "name": "copy-editing",
+      "slug": "copy-editing",
+      "repo": "coreyhaines31/marketingskills",
+      "author": "coreyhaines31",
+      "category": "Маркетинг и тексты",
+      "categorySlug": "marketing-i-teksty",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill copy-editing",
+      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 64891,
+      "starsLabel": "64.9 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Редактирует и сжимает готовые тексты за 7 проходов (Seven Sweeps): вычищает AI-штампы, канцелярит и лишние придаточные конструкции.",
+      "url": "https://neyro.pro/skills/copy-editing",
+      "updatedAt": "2026-12-13T08:06:36.669Z"
+    },
+    {
+      "name": "using-git-worktrees",
+      "slug": "using-git-worktrees",
+      "repo": "obra/superpowers",
+      "author": "obra",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/obra/superpowers --skill using-git-worktrees",
+      "githubUrl": "https://github.com/obra/superpowers",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 334199,
+      "starsLabel": "334.2 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Создаёт изолированное рабочее дерево Git (worktree) для новой фичи, чтобы параллельные эксперименты агента не ломали основную ветку.",
+      "url": "https://neyro.pro/skills/using-git-worktrees",
+      "updatedAt": "2026-12-07T11:55:10.041Z"
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "slug": "dispatching-parallel-agents",
+      "repo": "obra/superpowers",
+      "author": "obra",
+      "category": "Работа ИИ-агентов",
+      "categorySlug": "rabota-ii-agentov",
+      "installCommand": "npx skills add https://github.com/obra/superpowers --skill dispatching-parallel-agents",
+      "githubUrl": "https://github.com/obra/superpowers",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 334199,
+      "starsLabel": "334.2 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Запускает параллельных субагентов на 2+ независимые задачи без общего состояния, экономя время и сохраняя чистый контекст.",
+      "url": "https://neyro.pro/skills/dispatching-parallel-agents",
+      "updatedAt": "2026-12-13T08:06:36.669Z"
+    },
+    {
+      "name": "receiving-code-review",
+      "slug": "receiving-code-review",
+      "repo": "obra/superpowers",
+      "author": "obra",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/obra/superpowers --skill receiving-code-review",
+      "githubUrl": "https://github.com/obra/superpowers",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 334199,
+      "starsLabel": "334.2 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Учит агента критически проверять замечания с код-ревью по реальному коду, а не слепо соглашаться с ошибочными советами.",
+      "url": "https://neyro.pro/skills/receiving-code-review",
+      "updatedAt": "2026-12-07T11:55:20.295Z"
+    },
+    {
+      "name": "requesting-code-review",
+      "slug": "requesting-code-review",
+      "repo": "obra/superpowers",
+      "author": "obra",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/obra/superpowers --skill requesting-code-review",
+      "githubUrl": "https://github.com/obra/superpowers",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 334199,
+      "starsLabel": "334.2 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Собирает точный контекст по коммитам (BASE_SHA..HEAD_SHA) и отправляет изменения на независимую проверку субагенту-ревьюеру.",
+      "url": "https://neyro.pro/skills/requesting-code-review",
+      "updatedAt": "2026-12-07T11:55:20.196Z"
+    },
+    {
+      "name": "caveman-review",
+      "slug": "caveman-review",
+      "repo": "JuliusBrussee/caveman",
+      "author": "JuliusBrussee",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/JuliusBrussee/caveman --skill caveman-review",
+      "githubUrl": "https://github.com/JuliusBrussee/caveman",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 125337,
+      "starsLabel": "125.3 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Делает молниеносное код-ревью PR в формате «одна строка на замечание»: точная строка, суть проблемы и конкретный фикс.",
+      "url": "https://neyro.pro/skills/caveman-review",
+      "updatedAt": "2026-12-07T11:55:09.981Z"
+    },
+    {
+      "name": "caveman-commit",
+      "slug": "caveman-commit",
+      "repo": "JuliusBrussee/caveman",
+      "author": "JuliusBrussee",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/JuliusBrussee/caveman --skill caveman-commit",
+      "githubUrl": "https://github.com/JuliusBrussee/caveman",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 125337,
+      "starsLabel": "125.3 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Генерирует точные сообщения коммитов в формате Conventional Commits без воды, эмодзи и лишних AI-приписок.",
+      "url": "https://neyro.pro/skills/caveman-commit",
+      "updatedAt": "2026-12-07T11:55:09.947Z"
+    },
+    {
       "name": "caveman-compress",
       "slug": "caveman-compress",
       "repo": "JuliusBrussee/caveman",
@@ -1304,18 +1479,18 @@
       "updatedAt": "2026-12-07T11:55:09.786Z"
     },
     {
-      "name": "caveman-commit",
-      "slug": "caveman-commit",
-      "repo": "JuliusBrussee/caveman",
-      "author": "JuliusBrussee",
+      "name": "remotion-captions",
+      "slug": "remotion-captions",
+      "repo": "remotion-dev/skills",
+      "author": "remotion-dev",
       "category": "Разработка",
       "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/JuliusBrussee/caveman --skill caveman-commit",
-      "githubUrl": "https://github.com/JuliusBrussee/caveman",
+      "installCommand": "npx skills add https://github.com/remotion-dev/skills --skill remotion-captions",
+      "githubUrl": "https://github.com/remotion-dev/skills",
       "installsCount": 0,
       "installsLabel": "Новый",
-      "starsCount": 125337,
-      "starsLabel": "125.3 тыс",
+      "starsCount": 8917,
+      "starsLabel": "8.9 тыс",
       "supportedAgents": [
         "claude-code",
         "codex",
@@ -1324,59 +1499,9 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Генерирует точные сообщения коммитов в формате Conventional Commits без воды, эмодзи и лишних AI-приписок.",
-      "url": "https://neyro.pro/skills/caveman-commit",
-      "updatedAt": "2026-12-07T11:55:09.947Z"
-    },
-    {
-      "name": "caveman-review",
-      "slug": "caveman-review",
-      "repo": "JuliusBrussee/caveman",
-      "author": "JuliusBrussee",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/JuliusBrussee/caveman --skill caveman-review",
-      "githubUrl": "https://github.com/JuliusBrussee/caveman",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 125337,
-      "starsLabel": "125.3 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Делает молниеносное код-ревью PR в формате «одна строка на замечание»: точная строка, суть проблемы и конкретный фикс.",
-      "url": "https://neyro.pro/skills/caveman-review",
-      "updatedAt": "2026-12-07T11:55:09.981Z"
-    },
-    {
-      "name": "requesting-code-review",
-      "slug": "requesting-code-review",
-      "repo": "obra/superpowers",
-      "author": "obra",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/obra/superpowers --skill requesting-code-review",
-      "githubUrl": "https://github.com/obra/superpowers",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 334199,
-      "starsLabel": "334.2 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Собирает точный контекст по коммитам (BASE_SHA..HEAD_SHA) и отправляет изменения на независимую проверку субагенту-ревьюеру.",
-      "url": "https://neyro.pro/skills/requesting-code-review",
-      "updatedAt": "2026-12-07T11:55:20.196Z"
+      "shortDescription": "Транскрибирует аудио/видео, импортирует .srt и настраивает динамическую анимацию субтитров в стиле TikTok/Reels в Remotion.",
+      "url": "https://neyro.pro/skills/remotion-captions",
+      "updatedAt": "2026-12-07T11:56:15.074Z"
     },
     {
       "name": "canvas-design",
@@ -1404,31 +1529,6 @@
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
-      "name": "react-native-skills",
-      "slug": "react-native-skills",
-      "repo": "vercel-labs/agent-skills",
-      "author": "vercel-labs",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/vercel-labs/agent-skills --skill react-native-skills",
-      "githubUrl": "https://github.com/vercel-labs/agent-skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 35594,
-      "starsLabel": "35.6 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Набор правил Vercel для быстрых мобильных приложений на React Native и Expo: оптимизация списков, Reanimated и нативные модули.",
-      "url": "https://neyro.pro/skills/react-native-skills",
-      "updatedAt": "2026-12-07T11:56:15.106Z"
-    },
-    {
       "name": "claude-api",
       "slug": "claude-api",
       "repo": "anthropics/skills",
@@ -1454,18 +1554,18 @@
       "updatedAt": "2026-12-07T11:55:20.398Z"
     },
     {
-      "name": "remotion-captions",
-      "slug": "remotion-captions",
-      "repo": "remotion-dev/skills",
-      "author": "remotion-dev",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/remotion-dev/skills --skill remotion-captions",
-      "githubUrl": "https://github.com/remotion-dev/skills",
+      "name": "algorithmic-art",
+      "slug": "algorithmic-art",
+      "repo": "anthropics/skills",
+      "author": "anthropics",
+      "category": "Дизайн и UI",
+      "categorySlug": "dizayn-i-ui",
+      "installCommand": "npx skills add https://github.com/anthropics/skills --skill algorithmic-art",
+      "githubUrl": "https://github.com/anthropics/skills",
       "installsCount": 0,
       "installsLabel": "Новый",
-      "starsCount": 8917,
-      "starsLabel": "8.9 тыс",
+      "starsCount": 205341,
+      "starsLabel": "205.3 тыс",
       "supportedAgents": [
         "claude-code",
         "codex",
@@ -1474,9 +1574,9 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Транскрибирует аудио/видео, импортирует .srt и настраивает динамическую анимацию субтитров в стиле TikTok/Reels в Remotion.",
-      "url": "https://neyro.pro/skills/remotion-captions",
-      "updatedAt": "2026-12-07T11:56:15.074Z"
+      "shortDescription": "Создаёт интерактивное генеративное искусство на p5.js с полями шума, системами частиц и управляемыми параметрами.",
+      "url": "https://neyro.pro/skills/algorithmic-art",
+      "updatedAt": "2026-12-07T11:56:04.643Z"
     },
     {
       "name": "composition-patterns",
@@ -1529,18 +1629,18 @@
       "updatedAt": "2026-12-07T11:56:15.145Z"
     },
     {
-      "name": "algorithmic-art",
-      "slug": "algorithmic-art",
-      "repo": "anthropics/skills",
-      "author": "anthropics",
-      "category": "Дизайн и UI",
-      "categorySlug": "dizayn-i-ui",
-      "installCommand": "npx skills add https://github.com/anthropics/skills --skill algorithmic-art",
-      "githubUrl": "https://github.com/anthropics/skills",
+      "name": "react-native-skills",
+      "slug": "react-native-skills",
+      "repo": "vercel-labs/agent-skills",
+      "author": "vercel-labs",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/vercel-labs/agent-skills --skill react-native-skills",
+      "githubUrl": "https://github.com/vercel-labs/agent-skills",
       "installsCount": 0,
       "installsLabel": "Новый",
-      "starsCount": 205341,
-      "starsLabel": "205.3 тыс",
+      "starsCount": 35594,
+      "starsLabel": "35.6 тыс",
       "supportedAgents": [
         "claude-code",
         "codex",
@@ -1549,9 +1649,9 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Создаёт интерактивное генеративное искусство на p5.js с полями шума, системами частиц и управляемыми параметрами.",
-      "url": "https://neyro.pro/skills/algorithmic-art",
-      "updatedAt": "2026-12-07T11:56:04.643Z"
+      "shortDescription": "Набор правил Vercel для быстрых мобильных приложений на React Native и Expo: оптимизация списков, Reanimated и нативные модули.",
+      "url": "https://neyro.pro/skills/react-native-skills",
+      "updatedAt": "2026-12-07T11:56:15.106Z"
     },
     {
       "name": "remotion-best-practices",
@@ -1579,31 +1679,6 @@
       "updatedAt": "2026-12-07T11:56:15.031Z"
     },
     {
-      "name": "eas-app-stores",
-      "slug": "eas-app-stores",
-      "repo": "expo/skills",
-      "author": "expo",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/expo/skills --skill eas-app-stores",
-      "githubUrl": "https://github.com/expo/skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 4335,
-      "starsLabel": "4.3 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Настраивает сборку и публикацию iOS/Android приложений в TestFlight, App Store и Google Play через Expo Application Services (EAS).",
-      "url": "https://neyro.pro/skills/eas-app-stores",
-      "updatedAt": "2026-12-07T11:57:00.757Z"
-    },
-    {
       "name": "eas-update",
       "slug": "eas-update",
       "repo": "expo/skills",
@@ -1627,31 +1702,6 @@
       "shortDescription": "Настраивает мгновенные OTA-обновления JavaScript и стилей в Expo-приложениях через EAS Update в обход долгой модерации сторов.",
       "url": "https://neyro.pro/skills/eas-update",
       "updatedAt": "2026-12-07T11:57:10.964Z"
-    },
-    {
-      "name": "audit-context-building",
-      "slug": "audit-context-building",
-      "repo": "trailofbits/skills",
-      "author": "trailofbits",
-      "category": "Тестирование и проверка",
-      "categorySlug": "testirovanie-i-proverka",
-      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill audit-context-building",
-      "githubUrl": "https://github.com/trailofbits/skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 8692,
-      "starsLabel": "8.7 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Составляет глубокое досье незнакомого кода перед аудитом: фиксирует допущения, гарантии, инварианты и связи функций.",
-      "url": "https://neyro.pro/skills/audit-context-building",
-      "updatedAt": "2026-12-07T11:58:01.460Z"
     },
     {
       "name": "expo-native-ui",
@@ -1679,6 +1729,31 @@
       "updatedAt": "2026-12-07T11:57:00.458Z"
     },
     {
+      "name": "eas-app-stores",
+      "slug": "eas-app-stores",
+      "repo": "expo/skills",
+      "author": "expo",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/expo/skills --skill eas-app-stores",
+      "githubUrl": "https://github.com/expo/skills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 4335,
+      "starsLabel": "4.3 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Настраивает сборку и публикацию iOS/Android приложений в TestFlight, App Store и Google Play через Expo Application Services (EAS).",
+      "url": "https://neyro.pro/skills/eas-app-stores",
+      "updatedAt": "2026-12-07T11:57:00.757Z"
+    },
+    {
       "name": "expo-router",
       "slug": "expo-router",
       "repo": "expo/skills",
@@ -1704,13 +1779,13 @@
       "updatedAt": "2026-12-07T11:57:00.597Z"
     },
     {
-      "name": "differential-review",
-      "slug": "differential-review",
+      "name": "audit-context-building",
+      "slug": "audit-context-building",
       "repo": "trailofbits/skills",
       "author": "trailofbits",
       "category": "Тестирование и проверка",
       "categorySlug": "testirovanie-i-proverka",
-      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill differential-review",
+      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill audit-context-building",
       "githubUrl": "https://github.com/trailofbits/skills",
       "installsCount": 0,
       "installsLabel": "Новый",
@@ -1724,9 +1799,9 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Проводит аудит безопасности коммитов и PR: оценивает радиус поражения (blast radius), проверяет git blame и наличие тестов на изменения.",
-      "url": "https://neyro.pro/skills/differential-review",
-      "updatedAt": "2026-12-07T11:58:01.355Z"
+      "shortDescription": "Составляет глубокое досье незнакомого кода перед аудитом: фиксирует допущения, гарантии, инварианты и связи функций.",
+      "url": "https://neyro.pro/skills/audit-context-building",
+      "updatedAt": "2026-12-07T11:58:01.460Z"
     },
     {
       "name": "codeql",
@@ -1829,6 +1904,31 @@
       "updatedAt": "2026-12-07T11:57:11.142Z"
     },
     {
+      "name": "differential-review",
+      "slug": "differential-review",
+      "repo": "trailofbits/skills",
+      "author": "trailofbits",
+      "category": "Тестирование и проверка",
+      "categorySlug": "testirovanie-i-proverka",
+      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill differential-review",
+      "githubUrl": "https://github.com/trailofbits/skills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 8692,
+      "starsLabel": "8.7 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Проводит аудит безопасности коммитов и PR: оценивает радиус поражения (blast radius), проверяет git blame и наличие тестов на изменения.",
+      "url": "https://neyro.pro/skills/differential-review",
+      "updatedAt": "2026-12-07T11:58:01.355Z"
+    },
+    {
       "name": "expo-data-fetching",
       "slug": "expo-data-fetching",
       "repo": "expo/skills",
@@ -1904,31 +2004,6 @@
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
-      "name": "modern-python",
-      "slug": "modern-python",
-      "repo": "trailofbits/skills",
-      "author": "trailofbits",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill modern-python",
-      "githubUrl": "https://github.com/trailofbits/skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 8692,
-      "starsLabel": "8.7 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Переводит Python-проекты на современный стек инструментов: uv вместо pip/Poetry, ruff для линтинга, ty для типов и PEP 723/735.",
-      "url": "https://neyro.pro/skills/modern-python",
-      "updatedAt": "2026-12-07T11:58:12.729Z"
-    },
-    {
       "name": "sharp-edges",
       "slug": "sharp-edges",
       "repo": "trailofbits/skills",
@@ -1977,6 +2052,31 @@
       "shortDescription": "Настраивает современную TypeScript-авторизацию через Better Auth: сессии, адаптеры Drizzle/Prisma, OAuth, 2FA и переменные окружения.",
       "url": "https://neyro.pro/skills/better-auth-best-practices",
       "updatedAt": "2026-12-07T11:58:12.801Z"
+    },
+    {
+      "name": "modern-python",
+      "slug": "modern-python",
+      "repo": "trailofbits/skills",
+      "author": "trailofbits",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/trailofbits/skills --skill modern-python",
+      "githubUrl": "https://github.com/trailofbits/skills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 8692,
+      "starsLabel": "8.7 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Переводит Python-проекты на современный стек инструментов: uv вместо pip/Poetry, ruff для линтинга, ty для типов и PEP 723/735.",
+      "url": "https://neyro.pro/skills/modern-python",
+      "updatedAt": "2026-12-07T11:58:12.729Z"
     },
     {
       "name": "pricing",
@@ -2029,68 +2129,18 @@
       "updatedAt": "2026-12-07T11:58:12.761Z"
     },
     {
-      "name": "onboarding",
-      "slug": "onboarding-cro",
-      "repo": "coreyhaines31/marketingskills",
-      "author": "coreyhaines31",
-      "category": "Маркетинг и тексты",
-      "categorySlug": "marketing-i-teksty",
-      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding",
-      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 64891,
-      "starsLabel": "64.9 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Сокращает путь нового пользователя до «aha-момента» в первую сессию: убирает лишние туры, проектирует пустые состояния и чеклисты.",
-      "url": "https://neyro.pro/skills/onboarding-cro",
-      "updatedAt": "2026-12-13T08:06:36.669Z"
-    },
-    {
-      "name": "brand-guidelines",
-      "slug": "brand-guidelines",
-      "repo": "anthropics/skills",
-      "author": "anthropics",
-      "category": "Дизайн и UI",
-      "categorySlug": "dizayn-i-ui",
-      "installCommand": "npx skills add https://github.com/anthropics/skills --skill brand-guidelines",
-      "githubUrl": "https://github.com/anthropics/skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 205341,
-      "starsLabel": "205.3 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Применяет официальную палитру, типографику и визуальные стандарты бренда к документам, презентациям и веб-артефактам.",
-      "url": "https://neyro.pro/skills/brand-guidelines",
-      "updatedAt": "2026-12-07T11:56:04.592Z"
-    },
-    {
-      "name": "receiving-code-review",
-      "slug": "receiving-code-review",
-      "repo": "obra/superpowers",
-      "author": "obra",
+      "name": "workers-best-practices",
+      "slug": "workers-best-practices",
+      "repo": "cloudflare/skills",
+      "author": "cloudflare",
       "category": "Разработка",
       "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/obra/superpowers --skill receiving-code-review",
-      "githubUrl": "https://github.com/obra/superpowers",
+      "installCommand": "npx skills add https://github.com/cloudflare/skills --skill workers-best-practices",
+      "githubUrl": "https://github.com/cloudflare/skills",
       "installsCount": 0,
       "installsLabel": "Новый",
-      "starsCount": 334199,
-      "starsLabel": "334.2 тыс",
+      "starsCount": 3609,
+      "starsLabel": "3.6 тыс",
       "supportedAgents": [
         "claude-code",
         "codex",
@@ -2099,9 +2149,9 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Учит агента критически проверять замечания с код-ревью по реальному коду, а не слепо соглашаться с ошибочными советами.",
-      "url": "https://neyro.pro/skills/receiving-code-review",
-      "updatedAt": "2026-12-07T11:55:20.295Z"
+      "shortDescription": "Официальные стандарты разработки на Cloudflare Workers: стриминг тел запросов, наблюдаемость, ctx.waitUntil и защита от утечек состояния.",
+      "url": "https://neyro.pro/skills/workers-best-practices",
+      "updatedAt": "2026-12-07T11:57:11.066Z"
     },
     {
       "name": "cro",
@@ -2129,56 +2179,6 @@
       "updatedAt": "2026-12-07T11:59:00.655Z"
     },
     {
-      "name": "workers-best-practices",
-      "slug": "workers-best-practices",
-      "repo": "cloudflare/skills",
-      "author": "cloudflare",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/cloudflare/skills --skill workers-best-practices",
-      "githubUrl": "https://github.com/cloudflare/skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 3609,
-      "starsLabel": "3.6 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Официальные стандарты разработки на Cloudflare Workers: стриминг тел запросов, наблюдаемость, ctx.waitUntil и защита от утечек состояния.",
-      "url": "https://neyro.pro/skills/workers-best-practices",
-      "updatedAt": "2026-12-07T11:57:11.066Z"
-    },
-    {
-      "name": "using-git-worktrees",
-      "slug": "using-git-worktrees",
-      "repo": "obra/superpowers",
-      "author": "obra",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/obra/superpowers --skill using-git-worktrees",
-      "githubUrl": "https://github.com/obra/superpowers",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 334199,
-      "starsLabel": "334.2 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Создаёт изолированное рабочее дерево Git (worktree) для новой фичи, чтобы параллельные эксперименты агента не ломали основную ветку.",
-      "url": "https://neyro.pro/skills/using-git-worktrees",
-      "updatedAt": "2026-12-07T11:55:10.041Z"
-    },
-    {
       "name": "cold-email",
       "slug": "cold-email",
       "repo": "coreyhaines31/marketingskills",
@@ -2204,13 +2204,63 @@
       "updatedAt": "2026-12-07T11:59:11.404Z"
     },
     {
-      "name": "dispatching-parallel-agents",
-      "slug": "dispatching-parallel-agents",
+      "name": "brand-guidelines",
+      "slug": "brand-guidelines",
+      "repo": "anthropics/skills",
+      "author": "anthropics",
+      "category": "Дизайн и UI",
+      "categorySlug": "dizayn-i-ui",
+      "installCommand": "npx skills add https://github.com/anthropics/skills --skill brand-guidelines",
+      "githubUrl": "https://github.com/anthropics/skills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 205341,
+      "starsLabel": "205.3 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Применяет официальную палитру, типографику и визуальные стандарты бренда к документам, презентациям и веб-артефактам.",
+      "url": "https://neyro.pro/skills/brand-guidelines",
+      "updatedAt": "2026-12-07T11:56:04.592Z"
+    },
+    {
+      "name": "onboarding",
+      "slug": "onboarding-cro",
+      "repo": "coreyhaines31/marketingskills",
+      "author": "coreyhaines31",
+      "category": "Маркетинг и тексты",
+      "categorySlug": "marketing-i-teksty",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding",
+      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 64891,
+      "starsLabel": "64.9 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Сокращает путь нового пользователя до «aha-момента» в первую сессию: убирает лишние туры, проектирует пустые состояния и чеклисты.",
+      "url": "https://neyro.pro/skills/onboarding-cro",
+      "updatedAt": "2026-12-13T08:06:36.669Z"
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "slug": "finishing-a-development-branch",
       "repo": "obra/superpowers",
       "author": "obra",
-      "category": "Работа ИИ-агентов",
-      "categorySlug": "rabota-ii-agentov",
-      "installCommand": "npx skills add https://github.com/obra/superpowers --skill dispatching-parallel-agents",
+      "category": "Разработка",
+      "categorySlug": "razrabotka",
+      "installCommand": "npx skills add https://github.com/obra/superpowers --skill finishing-a-development-branch",
       "githubUrl": "https://github.com/obra/superpowers",
       "installsCount": 0,
       "installsLabel": "Новый",
@@ -2224,8 +2274,8 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Запускает параллельных субагентов на 2+ независимые задачи без общего состояния, экономя время и сохраняя чистый контекст.",
-      "url": "https://neyro.pro/skills/dispatching-parallel-agents",
+      "shortDescription": "Безопасно завершает разработку ветки: прогоняет все тесты, проверяет git worktree, предлагает merge/PR и убирает временные артефакты.",
+      "url": "https://neyro.pro/skills/finishing-a-development-branch",
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
@@ -2251,31 +2301,6 @@
       ],
       "shortDescription": "Внедряет нативные плавные переходы между страницами и состояниями в React и Next.js через View Transition API без тяжёлых библиотек.",
       "url": "https://neyro.pro/skills/react-view-transitions",
-      "updatedAt": "2026-12-13T08:06:36.669Z"
-    },
-    {
-      "name": "schema",
-      "slug": "schema-seo",
-      "repo": "coreyhaines31/marketingskills",
-      "author": "coreyhaines31",
-      "category": "Маркетинг и тексты",
-      "categorySlug": "marketing-i-teksty",
-      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill schema",
-      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 64891,
-      "starsLabel": "64.9 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Внедряет и валидирует микроразметку Schema.org (JSON-LD) для товаров, статей, отзывов и приложений по актуальным правилам Google.",
-      "url": "https://neyro.pro/skills/schema-seo",
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
@@ -2329,6 +2354,31 @@
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
+      "name": "schema",
+      "slug": "schema-seo",
+      "repo": "coreyhaines31/marketingskills",
+      "author": "coreyhaines31",
+      "category": "Маркетинг и тексты",
+      "categorySlug": "marketing-i-teksty",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill schema",
+      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
+      "installsCount": 0,
+      "installsLabel": "Новый",
+      "starsCount": 64891,
+      "starsLabel": "64.9 тыс",
+      "supportedAgents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "gemini-cli",
+        "antigravity"
+      ],
+      "shortDescription": "Внедряет и валидирует микроразметку Schema.org (JSON-LD) для товаров, статей, отзывов и приложений по актуальным правилам Google.",
+      "url": "https://neyro.pro/skills/schema-seo",
+      "updatedAt": "2026-12-13T08:06:36.669Z"
+    },
+    {
       "name": "site-architecture",
       "slug": "site-architecture",
       "repo": "coreyhaines31/marketingskills",
@@ -2354,18 +2404,18 @@
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
-      "name": "finishing-a-development-branch",
-      "slug": "finishing-a-development-branch",
-      "repo": "obra/superpowers",
-      "author": "obra",
+      "name": "vercel-optimize",
+      "slug": "vercel-optimize",
+      "repo": "vercel-labs/agent-skills",
+      "author": "vercel-labs",
       "category": "Разработка",
       "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/obra/superpowers --skill finishing-a-development-branch",
-      "githubUrl": "https://github.com/obra/superpowers",
+      "installCommand": "npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-optimize",
+      "githubUrl": "https://github.com/vercel-labs/agent-skills",
       "installsCount": 0,
       "installsLabel": "Новый",
-      "starsCount": 334199,
-      "starsLabel": "334.2 тыс",
+      "starsCount": 35594,
+      "starsLabel": "35.6 тыс",
       "supportedAgents": [
         "claude-code",
         "codex",
@@ -2374,8 +2424,8 @@
         "gemini-cli",
         "antigravity"
       ],
-      "shortDescription": "Безопасно завершает разработку ветки: прогоняет все тесты, проверяет git worktree, предлагает merge/PR и убирает временные артефакты.",
-      "url": "https://neyro.pro/skills/finishing-a-development-branch",
+      "shortDescription": "Анализирует проект на Vercel и снижает счета за хостинг: находит лишние вызовы Serverless-функций, неоптимальные изображения и промахи кэша.",
+      "url": "https://neyro.pro/skills/vercel-optimize",
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
@@ -2401,31 +2451,6 @@
       ],
       "shortDescription": "Официальный скилл Stripe по интеграции платежей: выбор Checkout vs Payment Element, подписки, вебхуки, Stripe Tax и песочницы.",
       "url": "https://neyro.pro/skills/stripe-best-practices",
-      "updatedAt": "2026-12-13T08:06:36.669Z"
-    },
-    {
-      "name": "vercel-optimize",
-      "slug": "vercel-optimize",
-      "repo": "vercel-labs/agent-skills",
-      "author": "vercel-labs",
-      "category": "Разработка",
-      "categorySlug": "razrabotka",
-      "installCommand": "npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-optimize",
-      "githubUrl": "https://github.com/vercel-labs/agent-skills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 35594,
-      "starsLabel": "35.6 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Анализирует проект на Vercel и снижает счета за хостинг: находит лишние вызовы Serverless-функций, неоптимальные изображения и промахи кэша.",
-      "url": "https://neyro.pro/skills/vercel-optimize",
       "updatedAt": "2026-12-13T08:06:36.669Z"
     },
     {
@@ -2476,31 +2501,6 @@
       ],
       "shortDescription": "Проектирует stateful-сервисы на Cloudflare Durable Objects: WebSockets, RPC-методы, встроенный SQLite, будильники (alarms) и шардирование.",
       "url": "https://neyro.pro/skills/durable-objects",
-      "updatedAt": "2026-12-13T08:06:36.669Z"
-    },
-    {
-      "name": "copy-editing",
-      "slug": "copy-editing",
-      "repo": "coreyhaines31/marketingskills",
-      "author": "coreyhaines31",
-      "category": "Маркетинг и тексты",
-      "categorySlug": "marketing-i-teksty",
-      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill copy-editing",
-      "githubUrl": "https://github.com/coreyhaines31/marketingskills",
-      "installsCount": 0,
-      "installsLabel": "Новый",
-      "starsCount": 64891,
-      "starsLabel": "64.9 тыс",
-      "supportedAgents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "windsurf",
-        "gemini-cli",
-        "antigravity"
-      ],
-      "shortDescription": "Редактирует и сжимает готовые тексты за 7 проходов (Seven Sweeps): вычищает AI-штампы, канцелярит и лишние придаточные конструкции.",
-      "url": "https://neyro.pro/skills/copy-editing",
       "updatedAt": "2026-12-13T08:06:36.669Z"
     }
   ]
